@@ -21,4 +21,7 @@ jobs:
         run: npm install
 
       - name: start server
-        run: npm start & curl --fail http://localhost:$PORT
+        run: npm start 
+
+      - name: checking server
+        run: sleep 10 & & curl --fail http://localhost:$PORT
