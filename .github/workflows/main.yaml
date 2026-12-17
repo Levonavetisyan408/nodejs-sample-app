@@ -12,16 +12,16 @@ jobs:
 
     env:
       PORT: 3000
-    
+
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-        
+
       - name: run npm
         run: npm install
 
       - name: start server
-        run: npm start 
+        run: npm start &
 
       - name: checking server
-        run: sleep 10 & & curl --fail http://localhost:$PORT
+        run: sleep 10 && curl --fail http://localhost:$PORT
