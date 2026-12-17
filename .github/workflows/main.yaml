@@ -10,6 +10,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: sample-nodejs-app-main
+    
     env:
       PORT: 3000
 
@@ -21,7 +25,4 @@ jobs:
         run: npm install
 
       - name: start server
-        run: npm test &
-
-      - name: checking server
-        run: sleep 10 && curl --fail http://localhost:$PORT
+        run: npm test
