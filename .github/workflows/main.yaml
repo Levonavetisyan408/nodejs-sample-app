@@ -12,8 +12,6 @@ jobs:
 
     env:
       PORT: 3000
-      
-
     
     steps:
       - name: Checkout
@@ -23,3 +21,8 @@ jobs:
       - name: run npm
         run: npm install
 
+      - name: start server
+        run: npm start
+
+      - name: test server
+        run:  http://localhost:$PORT
