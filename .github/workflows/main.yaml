@@ -7,11 +7,12 @@ on:
       - develop
 
 jobs:
-  runs-on: ubuntu-latest
+  test:
+   runs-on: ubuntu-latest
 
   steps:
     - name: Test
       uses: actions/checkout@v5
 
     - name: echo
-      run: echo "working"
+      run: echo "working".
